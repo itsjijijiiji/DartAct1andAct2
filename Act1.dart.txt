@@ -1,0 +1,12 @@
+// activty 1
+void main(){
+  String name = 'Alice';
+  print("Welcome, $name!");
+  
+  dynamic name1 = 'Alice';
+  name1= 25;
+  
+  print("Welcome, $name1!");
+}
+
+// kasi po pinagsama nalang yung dalawang magkaibang variable which is the string and dynamic and para hindi siya mag throw ng error dinagdagan nalang po ng #1.
